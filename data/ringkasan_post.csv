@@ -20,21 +20,21 @@ post_id,format,pola,slot,umur_jam,reach,views,saved,shares,comments,likes,simpan
 2026-11-01-malam,reel,C,malam,1075,41,45,0,0,0,0,0.0,0.0,,Kenapa bayar pakai HP terasa lebih ringan?
 2026-11-01-pagi,carousel,S,pagi,1067,2,9,0,0,0,0,0.0,0.0,,Template 5 Pos: gajimu dibagi otomatis
 2026-11-01-siang,reel,E,siang,1062,22,23,0,0,0,0,0.0,0.0,,Gaji Rp5 juta? Kirim Rp250 ribu dulu.
-2026-11-02-malam,reel,E,malam,1050,31,38,0,0,0,0,0.0,0.0,,"Dana darurat Rp1,8 juta"
-2026-11-02-pagi,carousel,B,pagi,1062,10,14,0,0,0,1,0.0,0.0,,3 kantong uang yang sering dicampur
-2026-11-02-siang,reel,A,siang,1057,9,9,0,0,0,0,0.0,0.0,,Paket data harian Rp10 ribu
-2026-11-03-siang,reel,D,siang,1034,12,12,0,0,0,0,0.0,0.0,,"Makan Rp35 ribu, bayar patungan Rp70 ribu"
-2026-11-06-malam,reel,S,malam,954,10,15,0,0,0,0,0.0,0.0,,Uangmu bocor ke mana? Cek dalam 2 menit
-2026-11-06-siang,reel,A,siang,961,19,24,0,0,0,1,0.0,0.0,,Ojek jarak dekat Rp10 ribu
-2026-11-07-malam,reel,D,malam,931,4,4,0,0,0,0,0.0,0.0,,Diajak nongkrong tiap Jumat
-2026-11-07-siang,reel,D,siang,938,19,22,0,0,0,0,0.0,0.0,,"Awal bulan: ""aku pantas dapat ini."""
-2026-11-08-malam,reel,C,malam,907,15,17,0,0,0,0,0.0,0.0,,"Kenapa promo ""hanya hari ini"" bikin kita buru-buru?"
-2026-11-08-siang,reel,A,siang,914,9,11,0,0,0,0,0.0,0.0,,Biaya admin transfer Rp6.500
-2026-11-09-malam,carousel,B,malam,882,4,7,0,0,0,0,0.0,0.0,,3 tempat uangmu tercatat yang jarang dicek sekaligus
-2026-11-09-siang,reel,A,siang,889,11,14,0,0,0,0,0.0,0.0,,Parkir Rp5 ribu
-2026-11-10-malam,reel,A,malam,858,21,26,0,0,0,0,0.0,0.0,,Es kopi Rp30 ribu
-2026-11-10-siang,reel,D,siang,866,13,14,0,0,0,0,0.0,0.0,,Notifikasi flash sale jam 12 siang
-2026-11-11-malam,carousel,B,malam,834,7,7,0,0,0,1,0.0,0.0,,4 aturan sebelum checkout
-2026-11-11-siang,reel,A,siang,841,2,4,0,0,0,0,0.0,0.0,,Biaya layanan Rp4 ribu
-2026-11-12-malam,reel,E,malam,810,22,27,0,0,0,0,0.0,0.0,,Liburan Rp3 juta dalam 6 bulan
-2026-11-12-siang,reel,A,siang,817,50,58,0,0,0,0,0.0,0.0,,Gorengan Rp2 ribu
+2026-11-02-malam,reel,E,malam,1066,31,38,0,0,0,0,0.0,0.0,,"Dana darurat Rp1,8 juta"
+2026-11-02-pagi,carousel,B,pagi,1078,10,14,0,0,0,1,0.0,0.0,,3 kantong uang yang sering dicampur
+2026-11-02-siang,reel,A,siang,1073,9,9,0,0,0,0,0.0,0.0,,Paket data harian Rp10 ribu
+2026-11-03-siang,reel,D,siang,1049,12,12,0,0,0,0,0.0,0.0,,"Makan Rp35 ribu, bayar patungan Rp70 ribu"
+2026-11-06-malam,reel,S,malam,970,10,15,0,0,0,0,0.0,0.0,,Uangmu bocor ke mana? Cek dalam 2 menit
+2026-11-06-siang,reel,A,siang,977,19,24,0,0,0,1,0.0,0.0,,Ojek jarak dekat Rp10 ribu
+2026-11-07-malam,reel,D,malam,946,4,4,0,0,0,0,0.0,0.0,,Diajak nongkrong tiap Jumat
+2026-11-07-siang,reel,D,siang,953,19,22,0,0,0,0,0.0,0.0,,"Awal bulan: ""aku pantas dapat ini."""
+2026-11-08-malam,reel,C,malam,922,15,17,0,0,0,0,0.0,0.0,,"Kenapa promo ""hanya hari ini"" bikin kita buru-buru?"
+2026-11-08-siang,reel,A,siang,929,9,11,0,0,0,0,0.0,0.0,,Biaya admin transfer Rp6.500
+2026-11-09-malam,carousel,B,malam,898,4,7,0,0,0,0,0.0,0.0,,3 tempat uangmu tercatat yang jarang dicek sekaligus
+2026-11-09-siang,reel,A,siang,905,11,14,0,0,0,0,0.0,0.0,,Parkir Rp5 ribu
+2026-11-10-malam,reel,A,malam,874,21,26,0,0,0,0,0.0,0.0,,Es kopi Rp30 ribu
+2026-11-10-siang,reel,D,siang,881,13,14,0,0,0,0,0.0,0.0,,Notifikasi flash sale jam 12 siang
+2026-11-11-malam,carousel,B,malam,850,7,7,0,0,0,1,0.0,0.0,,4 aturan sebelum checkout
+2026-11-11-siang,reel,A,siang,857,2,4,0,0,0,0,0.0,0.0,,Biaya layanan Rp4 ribu
+2026-11-12-malam,reel,E,malam,826,22,27,0,0,0,0,0.0,0.0,,Liburan Rp3 juta dalam 6 bulan
+2026-11-12-siang,reel,A,siang,833,50,58,0,0,0,0,0.0,0.0,,Gorengan Rp2 ribu
