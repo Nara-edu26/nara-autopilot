@@ -1,5 +1,11 @@
 # Catatan mingguan mesin konten Nara
 
+## 31 Des 2026 · rantai pengingat mingguan DIHENTIKAN
+- Akun tidak terbit sejak 12 Nov 2026 (49 hari). 0 dari 31 post gaya baru (13 Nov–13 Des) disetujui; antrean kosong sejak 14 Des.
+- Pemilik tidak membalas 8 pengingat (12 Nov–31 Des). Batch 3, 10, 17, 24, 31 Des sengaja tidak ditulis. Tidak ada pengingat berikutnya yang dijadwalkan.
+- `jeda` masih false; workflow Terbit & Metrik tetap berjalan (Terbit bisa gagal/mengirim email).
+- Memulai lagi: pemilik membalas "mulai lagi" di chat sesi Claude → batch baru mulai seri tim, Bedah Gaji #12 → pemilik menyetujui lewat halaman tinjau atau balasan. "jeda dulu" → set `jeda: true` dan hentikan email gagal.
+
 ## 26 Nov 2026 · batch 7–13 Des (gaya baru, minggu ke-4)
 - 7 reel malam: 7 Bedah Gaji #09 (Rp6 jt, Bekasi–Jakarta) · 8 tim (HP Rp4 jt tunai vs cicil) · 9 tanggal-tua (Pos Hidup tinggal Rp100 rb, TEMPLATE = satu-satunya jualan) · 10 Bedah Gaji #10 (Rp4,5 jt Makassar, tabungan nikah) · 11 tim (nikahan sepupu: pulang vs amplop) · 12 tanggal-tua (saldo Rp900 rb vs keranjang Rp450 rb, BOCOR) · 13 Bedah Gaji #11 (Rp8 jt Jakarta, nol di akhir bulan).
 - Validator: 85 post, 0 gagal. 7 cover dirender lokal; hook 11 Des dipendekkan karena kata terakhir tertutup kepala Nara.
